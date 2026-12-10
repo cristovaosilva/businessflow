@@ -17,12 +17,13 @@
         <meta content="Business Flow - Contabilidade e Gestão" property="og:title" />
         <meta
             content="Contabilidade, apoio fiscal e acompanhamento próximo para empresas, empreendedores e particulares."
-            name="twitter:title"
+            property="og:description"
         />
         <meta
             content="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6aa2596f69c5f06f46e25810_Open_Graph.jpg"
             property="og:image"
         />
+        <meta content="Business Flow - Contabilidade e Gestão" name="twitter:title" />
         <meta
             content="Contabilidade, apoio fiscal e acompanhamento próximo para empresas, empreendedores e particulares."
             name="twitter:description"
@@ -85,71 +86,40 @@
                     max-width: 100%;
                 }
 
-                .hero-about-wrapper,
-                .service-block-anim,
-                .service-sticky,
-                .case-result-sticky,
-                .stats-block-anim,
-                .testimonial-sticky,
-                .faq-sticky,
-                .section-footer {
-                    position: relative !important;
-                    height: auto !important;
-                    min-height: 0 !important;
-                    top: auto !important;
+                .hero-image-filter {
+                    background-color: rgba(15, 23, 42, 0.58) !important;
                 }
 
-                .case-result-left {
-                    position: relative !important;
-                    top: auto !important;
-                    margin-bottom: 16px !important;
-                }
-
-                .case-result-item,
-                .faq-items-wrapper,
-                [class*="faq-items-wrapper"],
-                .credentials-item-wrapper,
-                .testimonial-main-wrapper,
-                .slider-item {
-                    position: relative !important;
-                    top: auto !important;
-                    bottom: auto !important;
-                    left: auto !important;
-                    right: auto !important;
-                    transform: none !important;
-                    opacity: 1 !important;
-                    visibility: visible !important;
-                    margin-bottom: 20px !important;
-                }
-
-                .faq-left {
-                    position: relative !important;
-                    top: auto !important;
-                    align-self: stretch !important;
-                    margin-bottom: 24px !important;
-                }
-
-                .about-content-wrapper,
-                .faq-item-wrapper,
-                .case-result-flex,
-                .testimonial-main {
-                    position: relative !important;
+                .about-content-wrapper {
+                    position: relative;
                     z-index: 2;
+                    padding-top: 24px;
+                    padding-bottom: 24px;
                 }
 
-                img,
-                .hero-img,
-                .cr-img,
-                .stats-img,
-                .slider-image,
-                .footer-bg-img {
+                .case-result-item {
+                    margin-bottom: 16px;
+                }
+
+                .case-result-flex,
+                .case-result-img,
+                .cr-img {
                     max-width: 100% !important;
-                    height: auto !important;
                 }
 
-                .footer-brand-img {
-                    max-width: 220px !important;
+                .faq-left-item {
                     height: auto !important;
+                    min-height: 92px;
+                    padding: 14px !important;
+                }
+
+                .faq-left-item .faq-bs {
+                    white-space: normal !important;
+                    line-height: 1.35 !important;
+                }
+
+                .anim-block-wrapper.footer {
+                    display: none !important;
                 }
             }
         </style>
