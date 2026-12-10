@@ -17,13 +17,12 @@
         <meta content="Business Flow - Contabilidade e Gestão" property="og:title" />
         <meta
             content="Contabilidade, apoio fiscal e acompanhamento próximo para empresas, empreendedores e particulares."
-            property="og:description"
+            name="twitter:title"
         />
         <meta
             content="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6aa2596f69c5f06f46e25810_Open_Graph.jpg"
             property="og:image"
         />
-        <meta content="Business Flow - Contabilidade e Gestão" name="twitter:title" />
         <meta
             content="Contabilidade, apoio fiscal e acompanhamento próximo para empresas, empreendedores e particulares."
             name="twitter:description"
@@ -79,13 +78,79 @@
                 opacity: 1 !important;
             }
 
-            .case-result-list {
-                grid-column-gap: 32px;
-                grid-row-gap: 32px;
-                flex-flow: column;
-                align-items: flex-start;
-                display: flex;
-                width: 340px;
+            @media (max-width: 767px) {
+                html,
+                body {
+                    overflow-x: clip;
+                    max-width: 100%;
+                }
+
+                .hero-about-wrapper,
+                .service-block-anim,
+                .service-sticky,
+                .case-result-sticky,
+                .stats-block-anim,
+                .testimonial-sticky,
+                .faq-sticky,
+                .section-footer {
+                    position: relative !important;
+                    height: auto !important;
+                    min-height: 0 !important;
+                    top: auto !important;
+                }
+
+                .case-result-left {
+                    position: relative !important;
+                    top: auto !important;
+                    margin-bottom: 16px !important;
+                }
+
+                .case-result-item,
+                .faq-items-wrapper,
+                [class*="faq-items-wrapper"],
+                .credentials-item-wrapper,
+                .testimonial-main-wrapper,
+                .slider-item {
+                    position: relative !important;
+                    top: auto !important;
+                    bottom: auto !important;
+                    left: auto !important;
+                    right: auto !important;
+                    transform: none !important;
+                    opacity: 1 !important;
+                    visibility: visible !important;
+                    margin-bottom: 20px !important;
+                }
+
+                .faq-left {
+                    position: relative !important;
+                    top: auto !important;
+                    align-self: stretch !important;
+                    margin-bottom: 24px !important;
+                }
+
+                .about-content-wrapper,
+                .faq-item-wrapper,
+                .case-result-flex,
+                .testimonial-main {
+                    position: relative !important;
+                    z-index: 2;
+                }
+
+                img,
+                .hero-img,
+                .cr-img,
+                .stats-img,
+                .slider-image,
+                .footer-bg-img {
+                    max-width: 100% !important;
+                    height: auto !important;
+                }
+
+                .footer-brand-img {
+                    max-width: 220px !important;
+                    height: auto !important;
+                }
             }
         </style>
 
@@ -148,8 +213,8 @@
                     <div class="nav-item-copyright">
                         <div class="nav-item">
                             <div class="nav-bxs">Social Media</div>
-                            <a href="https://www.instagram.com" target="_blank" class="nav-bs _2">Instagram</a>
-                            <a href="https://www.linkedin.com" target="_blank" class="nav-bs _2">LinkedIn</a>
+                            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="nav-bs _2">Instagram</a>
+                            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="nav-bs _2">LinkedIn</a>
                         </div>
 
                         <div class="nav-bs _3 hide show">© 2026 BusinessFlow. Todos os direitos reservados.</div>
@@ -158,9 +223,10 @@
 
                 <div class="nav-right">
                     <div class="nav-h-list">
-                        <a href="#Home" class="nav-link-hd">Início</a><a href="#About" class="nav-link-hd">Sobre Nós</a
-                        ><a href="#Service" class="nav-link-hd">Serviços</a
-                        ><a href="#CMS" class="nav-link-hd">Casos de Sucesso</a>
+                        <a href="#Home" class="nav-link-hd">Início</a>
+                        <a href="#About" class="nav-link-hd">Sobre Nós</a>
+                        <a href="#Service" class="nav-link-hd">Serviços</a>
+                        <a href="#CMS" class="nav-link-hd">Casos de Sucesso</a>
                     </div>
 
                     <div class="nav-bs _3 hide">© 2026 BusinessFlow. Todos os direitos reservados.</div>
@@ -194,14 +260,15 @@
                     </div>
 
                     <div class="navbar-menu-open">
-                        <a href="/" aria-current="page" class="nav-link landing w--current">Início</a
-                        ><a href="#About" class="nav-link landing">Sobre Nós</a
-                        ><a href="#Service" class="nav-link landing">Serviços</a
-                        ><a href="#CMS" class="nav-link landing">Casos de Sucesso</a>
+                        <a href="/" aria-current="page" class="nav-link landing w--current">Início</a>
+                        <a href="#About" class="nav-link landing">Sobre Nós</a>
+                        <a href="#Service" class="nav-link landing">Serviços</a>
+                        <a href="#CMS" class="nav-link landing">Casos de Sucesso</a>
                     </div>
                 </div>
             </div>
         </section>
+
         <section class="section-preload">
             <div class="w-layout-blockcontainer container-preload w-container">
                 <div class="preload-content-wrapper">
@@ -215,6 +282,7 @@
                 </div>
             </div>
         </section>
+
         <div id="Home" class="hero-about-wrapper">
             <div id="About" class="anchor about"></div>
 
@@ -228,7 +296,7 @@
                                 loading="lazy"
                                 width="480"
                                 height="300"
-                                alt="Woman with glasses and long hair tied back sitting at a wooden desk typing on a small keyboard, illuminated by natural light against a dark background."
+                                alt="Mulher de óculos e cabelo comprido apanhado sentada numa secretária de madeira a escrever num teclado, iluminada por luz natural."
                                 class="hero-img _2"
                             />
                         </div>
@@ -237,9 +305,9 @@
                     <div class="w-layout-blockcontainer container-hero w-container">
                         <div class="hero-content-wrapper">
                             <div class="hero-brand-h">
-                                <a href="index.html" aria-current="page" class="hero-brand w-inline-block w--current"
-                                    ><img src="img/logo.png" loading="lazy" width="200" height="auto" alt="BusinessFlow" class=""
-                                /></a>
+                                <a href="/" aria-current="page" class="hero-brand w-inline-block w--current">
+                                    <img src="img/logo.png" loading="lazy" width="200" height="auto" alt="BusinessFlow" class="" />
+                                </a>
                                 <div class="hero-h-block">
                                     <h1 class="hero-h01">Contabilidade</h1>
                                     <div class="hero-h-plus-img">
@@ -261,7 +329,13 @@
                                 <div class="hero-paragraph-btn">
                                     <p class="hero-bs">Contabilidade, apoio fiscal e acompanhamento próximo para empresas, empreendedores e particulares — para que a sua única preocupação seja fazer crescer o seu negócio.</p>
                                     <div class="btn-wrapper hero">
-                                        <a data-wf--btn-primary--variant="base" data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab" data-wf-variant-state="base" href="mailto:carla.a.ribeiro@gmail.com" class="btn-primary-wrapper w-inline-block">
+                                        <a
+                                            data-wf--btn-primary--variant="base"
+                                            data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab"
+                                            data-wf-variant-state="base"
+                                            href="#wf-form-Footer-Form"
+                                            class="btn-primary-wrapper w-inline-block"
+                                        >
                                             <div class="btn-primary left">
                                                 <div class="btn-primary-test-wrapper">
                                                     <div class="btn-primary-text _1">Agendar Reunião</div>
@@ -273,11 +347,25 @@
                                             <div class="btn-primary icon">
                                                 <div class="arrow-btn-wrapper">
                                                     <div class="arrow-wrapper">
-                                                        <img width="24" height="24" alt="" src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg" loading="lazy" class="arrow-btn"/>
+                                                        <img
+                                                            width="24"
+                                                            height="24"
+                                                            alt=""
+                                                            src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg"
+                                                            loading="lazy"
+                                                            class="arrow-btn"
+                                                        />
                                                     </div>
 
                                                     <div class="arrow-wrapper">
-                                                        <img width="24" height="24" alt="" src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg" loading="lazy" class="arrow-btn"/>
+                                                        <img
+                                                            width="24"
+                                                            height="24"
+                                                            alt=""
+                                                            src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg"
+                                                            loading="lazy"
+                                                            class="arrow-btn"
+                                                        />
                                                     </div>
                                                 </div>
                                             </div>
@@ -302,7 +390,7 @@
                                             loading="lazy"
                                             width="480"
                                             height="300"
-                                            alt="Woman with glasses and long hair tied back sitting at a wooden desk typing on a small keyboard, illuminated by natural light against a dark background."
+                                            alt="Mulher de óculos e cabelo comprido apanhado sentada numa secretária de madeira a escrever num teclado, iluminada por luz natural."
                                             class="hero-img"
                                         />
                                     </div>
@@ -311,6 +399,7 @@
                         </div>
                     </div>
                 </section>
+
                 <section class="section-about">
                     <div class="w-layout-blockcontainer container-about w-container">
                         <div class="about-content-wrapper">
@@ -366,10 +455,13 @@
                                     </div>
 
                                     <div class="btn-wrapper">
-                                        <a data-wf--btn-primary--variant="white" data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab"
+                                        <a
+                                            data-wf--btn-primary--variant="white"
+                                            data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab"
                                             data-wf-variant-state="d8b0d06c-e590-31ec-2115-697549a74e0c"
-                                            href="mailto:carla.a.ribeiro@gmail.com"
-                                            class="btn-primary-wrapper w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c w-inline-block">
+                                            href="#wf-form-Footer-Form"
+                                            class="btn-primary-wrapper w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c w-inline-block"
+                                        >
                                             <div class="btn-primary w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c left">
                                                 <div class="btn-primary-test-wrapper">
                                                     <div class="btn-primary-text w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c _1">Agendar Reunião</div>
@@ -380,11 +472,25 @@
                                             <div class="btn-primary w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c icon">
                                                 <div class="arrow-btn-wrapper">
                                                     <div class="arrow-wrapper">
-                                                        <img width="24" height="24" alt="" src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg" loading="lazy" class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"/>
+                                                        <img
+                                                            width="24"
+                                                            height="24"
+                                                            alt=""
+                                                            src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg"
+                                                            loading="lazy"
+                                                            class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                        />
                                                     </div>
 
                                                     <div class="arrow-wrapper">
-                                                        <img width="24" height="24" alt="" src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg" loading="lazy" class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"/>
+                                                        <img
+                                                            width="24"
+                                                            height="24"
+                                                            alt=""
+                                                            src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg"
+                                                            loading="lazy"
+                                                            class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                        />
                                                     </div>
                                                 </div>
                                             </div>
@@ -397,7 +503,8 @@
                                 <div
                                     data-wf-component-id="2d09d8d7-e2e0-abbd-db1b-d1f015d75ee1"
                                     data-wf-variant-state="base"
-                                    class="service-item">
+                                    class="service-item"
+                                >
                                     <div class="service-item-top">
                                         <div class="service-top-left">
                                             <div class="service-bxs mobile-hide">01</div>
@@ -415,7 +522,8 @@
                                                 alt=""
                                                 src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8ff9acae7857075678cfec_Icon%20(2).svg"
                                                 loading="lazy"
-                                                class="img-item-left"/>
+                                                class="img-item-left"
+                                            />
                                         </div>
                                     </div>
 
@@ -427,7 +535,8 @@
                                                 alt=""
                                                 src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8ff9acae7857075678cfec_Icon%20(2).svg"
                                                 loading="lazy"
-                                                class="service-img"/>
+                                                class="service-img"
+                                            />
                                         </div>
 
                                         <div class="service-tag-wrapper">
@@ -442,8 +551,7 @@
 
                                         <div class="service-top-right">
                                             <p class="service-bs desktop-hide mobile-show">
-                                                Guidance for businesses navigating important decisions, transactions,
-                                                and changes in their operations.
+                                                Acompanhamento na escolha da forma jurídica, registos e arranque fiscal com segurança.
                                             </p>
                                         </div>
                                     </div>
@@ -452,7 +560,8 @@
                                 <div
                                     data-wf-component-id="2d09d8d7-e2e0-abbd-db1b-d1f015d75ee1"
                                     data-wf-variant-state="base"
-                                    class="service-item">
+                                    class="service-item"
+                                >
                                     <div class="service-item-top">
                                         <div class="service-top-left">
                                             <div class="service-bxs mobile-hide">02</div>
@@ -470,7 +579,8 @@
                                                 alt=""
                                                 src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a90e5e95ddb889386aa2b1c_Icon%20(3).svg"
                                                 loading="lazy"
-                                                class="img-item-left"/>
+                                                class="img-item-left"
+                                            />
                                         </div>
                                     </div>
 
@@ -482,7 +592,8 @@
                                                 alt=""
                                                 src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a90e5e95ddb889386aa2b1c_Icon%20(3).svg"
                                                 loading="lazy"
-                                                class="service-img"/>
+                                                class="service-img"
+                                            />
                                         </div>
 
                                         <div class="service-tag-wrapper">
@@ -497,8 +608,7 @@
 
                                         <div class="service-top-right">
                                             <p class="service-bs desktop-hide mobile-show">
-                                                Practical financial guidance for planning, transactions, investment
-                                                decisions, and long-term business growth.
+                                                Cumprimento rigoroso das obrigações fiscais, balanços e apoio à decisão.
                                             </p>
                                         </div>
                                     </div>
@@ -507,7 +617,8 @@
                                 <div
                                     data-wf-component-id="2d09d8d7-e2e0-abbd-db1b-d1f015d75ee1"
                                     data-wf-variant-state="base"
-                                    class="service-item">
+                                    class="service-item"
+                                >
                                     <div class="service-item-top">
                                         <div class="service-top-left">
                                             <div class="service-bxs mobile-hide">03</div>
@@ -525,7 +636,8 @@
                                                 alt=""
                                                 src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a90e5e9b30fe8350012b267_Icon%20(4).svg"
                                                 loading="lazy"
-                                                class="img-item-left"/>
+                                                class="img-item-left"
+                                            />
                                         </div>
                                     </div>
 
@@ -537,7 +649,8 @@
                                                 alt=""
                                                 src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a90e5e9b30fe8350012b267_Icon%20(4).svg"
                                                 loading="lazy"
-                                                class="service-img"/>
+                                                class="service-img"
+                                            />
                                         </div>
 
                                         <div class="service-tag-wrapper">
@@ -552,8 +665,7 @@
 
                                         <div class="service-top-right">
                                             <p class="service-bs desktop-hide mobile-show">
-                                                Legal and financial support for acquisitions, mergers, and other
-                                                transactions from initial review through completion.
+                                                Acompanhamento contínuo, declarações em dia e otimização fiscal para ENI.
                                             </p>
                                         </div>
                                     </div>
@@ -562,7 +674,8 @@
                                 <div
                                     data-wf-component-id="2d09d8d7-e2e0-abbd-db1b-d1f015d75ee1"
                                     data-wf-variant-state="base"
-                                    class="service-item">
+                                    class="service-item"
+                                >
                                     <div class="service-item-top">
                                         <div class="service-top-left">
                                             <div class="service-bxs mobile-hide">04</div>
@@ -580,7 +693,8 @@
                                                 alt=""
                                                 src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a90e5e9de5562391f6add7b_Icon%20(6).svg"
                                                 loading="lazy"
-                                                class="img-item-left"/>
+                                                class="img-item-left"
+                                            />
                                         </div>
                                     </div>
 
@@ -608,8 +722,7 @@
 
                                         <div class="service-top-right">
                                             <p class="service-bs desktop-hide mobile-show">
-                                                Ongoing legal guidance to help businesses manage agreements, regulatory
-                                                matters, and commercial relationships.
+                                                Recibos, contribuições e mapas legais tratados com rigor e pontualidade.
                                             </p>
                                         </div>
                                     </div>
@@ -620,16 +733,21 @@
                                         <div data-wf--label-pointer--variant="base" class="label-pointer">
                                             <div class="about-label-pointer"></div>
 
-                                            <div class="about-bxs">Service Details<br /></div>
+                                            <div class="about-bxs">Detalhes do Serviço<br /></div>
                                         </div>
                                         <p class="service-bs">
-                                            Comprehensive guidance to help businesses navigate complex transitions,
-                                            regulatory requirements, and strategic restructuring.
+                                            Acompanhamento claro e próximo em cada fase do negócio.
                                         </p>
                                     </div>
 
                                     <div class="btn-wrapper">
-                                        <a data-wf--btn-primary--variant="white" data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab" data-wf-variant-state="d8b0d06c-e590-31ec-2115-697549a74e0c" href="mailto:carla.a.ribeiro@gmail.com" class="btn-primary-wrapper w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c w-inline-block">
+                                        <a
+                                            data-wf--btn-primary--variant="white"
+                                            data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab"
+                                            data-wf-variant-state="d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                            href="#wf-form-Footer-Form"
+                                            class="btn-primary-wrapper w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c w-inline-block"
+                                        >
                                             <div class="btn-primary w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c left">
                                                 <div class="btn-primary-test-wrapper">
                                                     <div class="btn-primary-text w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c _1">Agendar Reunião</div>
@@ -640,11 +758,25 @@
                                             <div class="btn-primary w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c icon">
                                                 <div class="arrow-btn-wrapper">
                                                     <div class="arrow-wrapper">
-                                                        <img width="24" height="24" alt="" src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg" loading="lazy" class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"/>
+                                                        <img
+                                                            width="24"
+                                                            height="24"
+                                                            alt=""
+                                                            src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg"
+                                                            loading="lazy"
+                                                            class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                        />
                                                     </div>
 
                                                     <div class="arrow-wrapper">
-                                                        <img width="24" height="24" alt="" src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg" loading="lazy" class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"/>
+                                                        <img
+                                                            width="24"
+                                                            height="24"
+                                                            alt=""
+                                                            src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg"
+                                                            loading="lazy"
+                                                            class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                        />
                                                     </div>
                                                 </div>
                                             </div>
@@ -697,15 +829,17 @@
                                         <div role="listitem" class="case-result-flex w-dyn-item">
                                             <div class="case-result-inner-flex">
                                                 <div class="case-result-h-description">
-                                                    <h3 class="case-result-h04">Constituição e <br>Abertura de Atividade</h3>
+                                                    <h3 class="case-result-h04">Constituição e Abertura de Atividade</h3>
                                                     <div class="case-result-paragraph">
-                                                        <p class="corporate-acquisition-bs">Apoio completo na abertura de empresa ou início de atividade nas Finanças e Segurança Social, com enquadramento fiscal adequado desde o primeiro dia.</p>
+                                                        <p class="corporate-acquisition-bs">
+                                                            Apoio completo na abertura de empresa ou início de atividade nas Finanças e Segurança Social, com enquadramento fiscal adequado desde o primeiro dia.
+                                                        </p>
                                                     </div>
                                                 </div>
 
                                                 <div class="case-result-list">
                                                     <div class="case-result-text-list">
-                                                        <div class="case-result-bxs">Criação & Arranque</div>
+                                                        <div class="case-result-bxs">Contexto</div>
 
                                                         <div class="case-result-bs">
                                                             Estruturar o arranque de um novo negócio ou atividade independente sem falhas burocráticas.
@@ -716,9 +850,7 @@
                                                         <div class="case-result-bxs">Resultados principais</div>
 
                                                         <div class="label-pointer-list">
-                                                            <div
-                                                                data-wf--label-pointer--variant="primary"
-                                                                class="label-pointer">
+                                                            <div data-wf--label-pointer--variant="primary" class="label-pointer">
                                                                 <div class="about-label-pointer w-variant-d6ab1b5e-ac11-7eab-ade6-7bec3224cd47"></div>
                                                                 <div class="about-bxs w-variant-d6ab1b5e-ac11-7eab-ade6-7bec3224cd47">Enquadramento fiscal correto</div>
                                                             </div>
@@ -739,12 +871,18 @@
 
                                             <div class="case-result-bottom">
                                                 <div class="case-result-tag">
-                                                    <div class="case-result-bxs">Criação & Arranque</div>
+                                                    <div class="case-result-bxs">Criação &amp; Arranque</div>
                                                 </div>
 
                                                 <div class="case-result-img">
                                                     <div class="btn-wrapper case-result-cms">
-                                                        <a data-wf--btn-primary--variant="white" data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab" data-wf-variant-state="d8b0d06c-e590-31ec-2115-697549a74e0c" href="mailto:carla.a.ribeiro@gmail.com" class="btn-primary-wrapper w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c w-inline-block">
+                                                        <a
+                                                            data-wf--btn-primary--variant="white"
+                                                            data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab"
+                                                            data-wf-variant-state="d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                            href="#wf-form-Footer-Form"
+                                                            class="btn-primary-wrapper w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c w-inline-block"
+                                                        >
                                                             <div class="btn-primary w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c left">
                                                                 <div class="btn-primary-test-wrapper">
                                                                     <div class="btn-primary-text w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c _1">Agendar Reunião</div>
@@ -755,17 +893,43 @@
                                                             <div class="btn-primary w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c icon">
                                                                 <div class="arrow-btn-wrapper">
                                                                     <div class="arrow-wrapper">
-                                                                        <img width="24" height="24" alt="" src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg" loading="lazy" class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"/>
+                                                                        <img
+                                                                            width="24"
+                                                                            height="24"
+                                                                            alt=""
+                                                                            src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg"
+                                                                            loading="lazy"
+                                                                            class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                                        />
                                                                     </div>
 
                                                                     <div class="arrow-wrapper">
-                                                                        <img width="24" height="24" alt="" src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg" loading="lazy" class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"/>
+                                                                        <img
+                                                                            width="24"
+                                                                            height="24"
+                                                                            alt=""
+                                                                            src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg"
+                                                                            loading="lazy"
+                                                                            class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                                        />
                                                                     </div>
                                                                 </div>
                                                             </div>
                                                         </a>
                                                     </div>
-                                                    <img width="760" height="380" alt="" src="img/2.png" loading="lazy" sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 760px" srcset="img/2.png 500w,img/2.png 760w" class="cr-img"/>
+                                                    <img
+                                                        width="760"
+                                                        height="380"
+                                                        alt=""
+                                                        src="https://cdn.prod.website-files.com/6a90eac2adb2cf9322184655/6a90eb249d1865696864ba97_Image%20(4).webp"
+                                                        loading="lazy"
+                                                        sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 760px"
+                                                        srcset="
+                                                            https://cdn.prod.website-files.com/6a90eac2adb2cf9322184655/6a90eb249d1865696864ba97_Image%20(4)-p-500.webp 500w,
+                                                            https://cdn.prod.website-files.com/6a90eac2adb2cf9322184655/6a90eb249d1865696864ba97_Image%20(4).webp       760w
+                                                        "
+                                                        class="cr-img"
+                                                    />
                                                 </div>
                                             </div>
                                         </div>
@@ -779,17 +943,21 @@
                                         <div role="listitem" class="case-result-flex w-dyn-item">
                                             <div class="case-result-inner-flex">
                                                 <div class="case-result-h-description">
-                                                    <h3 class="case-result-h04">Reorganização Fiscal <br>e Transição de Regime</h3>
+                                                    <h3 class="case-result-h04">Reorganização Fiscal e Transição de Regime</h3>
                                                     <div class="case-result-paragraph">
-                                                        <p class="corporate-acquisition-bs">Revisão do enquadramento em IVA, IRS ou IRC e transição acompanhada entre regimes (como recibos verdes para contabilidade organizada ou unipessoal).</p>
+                                                        <p class="corporate-acquisition-bs">
+                                                            Revisão do enquadramento em IVA, IRS ou IRC e transição acompanhada entre regimes (como recibos verdes para contabilidade organizada ou unipessoal).
+                                                        </p>
                                                     </div>
                                                 </div>
 
                                                 <div class="case-result-list">
                                                     <div class="case-result-text-list">
-                                                        <div class="case-result-bxs">Fiscalidade</div>
+                                                        <div class="case-result-bxs">Contexto</div>
 
-                                                        <div class="case-result-bs">Ajustar a estrutura fiscal e contabilística à evolução real da faturação e da equipa.</div>
+                                                        <div class="case-result-bs">
+                                                            Ajustar a estrutura fiscal e contabilística à evolução real da faturação e da equipa.
+                                                        </div>
                                                     </div>
 
                                                     <div class="case-result-text-list key-outcome">
@@ -822,7 +990,13 @@
 
                                                 <div class="case-result-img">
                                                     <div class="btn-wrapper case-result-cms">
-                                                        <a data-wf--btn-primary--variant="white" data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab" data-wf-variant-state="d8b0d06c-e590-31ec-2115-697549a74e0c" href="mailto:carla.a.ribeiro@gmail.com" class="btn-primary-wrapper w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c w-inline-block">
+                                                        <a
+                                                            data-wf--btn-primary--variant="white"
+                                                            data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab"
+                                                            data-wf-variant-state="d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                            href="#wf-form-Footer-Form"
+                                                            class="btn-primary-wrapper w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c w-inline-block"
+                                                        >
                                                             <div class="btn-primary w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c left">
                                                                 <div class="btn-primary-test-wrapper">
                                                                     <div class="btn-primary-text w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c _1">Agendar Reunião</div>
@@ -833,17 +1007,42 @@
                                                             <div class="btn-primary w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c icon">
                                                                 <div class="arrow-btn-wrapper">
                                                                     <div class="arrow-wrapper">
-                                                                        <img width="24" height="24" alt="" src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg" loading="lazy" class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"/>
+                                                                        <img
+                                                                            width="24"
+                                                                            height="24"
+                                                                            alt=""
+                                                                            src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg"
+                                                                            loading="lazy"
+                                                                            class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                                        />
                                                                     </div>
 
                                                                     <div class="arrow-wrapper">
-                                                                        <img width="24" height="24" alt="" src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg" loading="lazy" class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"/>
+                                                                        <img
+                                                                            width="24"
+                                                                            height="24"
+                                                                            alt=""
+                                                                            src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg"
+                                                                            loading="lazy"
+                                                                            class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                                        />
                                                                     </div>
                                                                 </div>
                                                             </div>
                                                         </a>
                                                     </div>
-                                                    <img width="760" height="380" alt="" src="img/3.png" loading="lazy" sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 760px" srcset="img/3.png 500w, img/3.png 760w" class="cr-img"
+                                                    <img
+                                                        width="760"
+                                                        height="380"
+                                                        alt=""
+                                                        src="https://cdn.prod.website-files.com/6a90eac2adb2cf9322184655/6a90eba2ac5cc5067d80237f_Image%20(5).webp"
+                                                        loading="lazy"
+                                                        sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 760px"
+                                                        srcset="
+                                                            https://cdn.prod.website-files.com/6a90eac2adb2cf9322184655/6a90eba2ac5cc5067d80237f_Image%20(5)-p-500.webp 500w,
+                                                            https://cdn.prod.website-files.com/6a90eac2adb2cf9322184655/6a90eba2ac5cc5067d80237f_Image%20(5).webp       760w
+                                                        "
+                                                        class="cr-img"
                                                     />
                                                 </div>
                                             </div>
@@ -858,17 +1057,21 @@
                                         <div role="listitem" class="case-result-flex w-dyn-item">
                                             <div class="case-result-inner-flex">
                                                 <div class="case-result-h-description">
-                                                    <h3 class="case-result-h04">Regularização e <br>Organização Contabilística</h3>
+                                                    <h3 class="case-result-h04">Regularização e Organização Contabilística</h3>
                                                     <div class="case-result-paragraph">
-                                                        <p class="corporate-acquisition-bs">Recuperação de registos em atraso, conciliação de documentos e organização mensal das contas para ter informação fiável sempre disponível.</p>
+                                                        <p class="corporate-acquisition-bs">
+                                                            Recuperação de registos em atraso, conciliação de documentos e organização mensal das contas para ter informação fiável sempre disponível.
+                                                        </p>
                                                     </div>
                                                 </div>
 
                                                 <div class="case-result-list">
                                                     <div class="case-result-text-list">
-                                                        <div class="case-result-bxs">Contabilidade</div>
+                                                        <div class="case-result-bxs">Contexto</div>
 
-                                                        <div class="case-result-bs">Colocar a contabilidade e o arquivo documental em ordem após fases de crescimento rápido ou mudança de contabilista.</div>
+                                                        <div class="case-result-bs">
+                                                            Colocar a contabilidade e o arquivo documental em ordem após fases de crescimento rápido ou mudança de contabilista.
+                                                        </div>
                                                     </div>
 
                                                     <div class="case-result-text-list key-outcome">
@@ -901,7 +1104,13 @@
 
                                                 <div class="case-result-img">
                                                     <div class="btn-wrapper case-result-cms">
-                                                        <a data-wf--btn-primary--variant="white" data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab" data-wf-variant-state="d8b0d06c-e590-31ec-2115-697549a74e0c" href="mailto:carla.a.ribeiro@gmail.com" class="btn-primary-wrapper w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c w-inline-block">
+                                                        <a
+                                                            data-wf--btn-primary--variant="white"
+                                                            data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab"
+                                                            data-wf-variant-state="d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                            href="#wf-form-Footer-Form"
+                                                            class="btn-primary-wrapper w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c w-inline-block"
+                                                        >
                                                             <div class="btn-primary w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c left">
                                                                 <div class="btn-primary-test-wrapper">
                                                                     <div class="btn-primary-text w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c _1">Agendar Reunião</div>
@@ -912,17 +1121,43 @@
                                                             <div class="btn-primary w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c icon">
                                                                 <div class="arrow-btn-wrapper">
                                                                     <div class="arrow-wrapper">
-                                                                        <img width="24" height="24" alt="" src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg" loading="lazy" class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"/>
+                                                                        <img
+                                                                            width="24"
+                                                                            height="24"
+                                                                            alt=""
+                                                                            src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg"
+                                                                            loading="lazy"
+                                                                            class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                                        />
                                                                     </div>
 
                                                                     <div class="arrow-wrapper">
-                                                                        <img width="24" height="24" alt="" src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg" loading="lazy" class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"/>
+                                                                        <img
+                                                                            width="24"
+                                                                            height="24"
+                                                                            alt=""
+                                                                            src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg"
+                                                                            loading="lazy"
+                                                                            class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                                        />
                                                                     </div>
                                                                 </div>
                                                             </div>
                                                         </a>
                                                     </div>
-                                                    <img width="760" height="380" alt="" src="img/4.png" loading="lazy" sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 760px" srcset="img/4.png 500w,img/4.png 760w" class="cr-img"/>
+                                                    <img
+                                                        width="760"
+                                                        height="380"
+                                                        alt=""
+                                                        src="https://cdn.prod.website-files.com/6a90eac2adb2cf9322184655/6a90ebd2cf9ab981aa87f872_Image%20(6).webp"
+                                                        loading="lazy"
+                                                        sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 760px"
+                                                        srcset="
+                                                            https://cdn.prod.website-files.com/6a90eac2adb2cf9322184655/6a90ebd2cf9ab981aa87f872_Image%20(6)-p-500.webp 500w,
+                                                            https://cdn.prod.website-files.com/6a90eac2adb2cf9322184655/6a90ebd2cf9ab981aa87f872_Image%20(6).webp       760w
+                                                        "
+                                                        class="cr-img"
+                                                    />
                                                 </div>
                                             </div>
                                         </div>
@@ -936,20 +1171,26 @@
                                         <div role="listitem" class="case-result-flex w-dyn-item">
                                             <div class="case-result-inner-flex">
                                                 <div class="case-result-h-description">
-                                                    <h3 class="case-result-h04">Planeamento e <br>Crescimento Sustentável</h3>
+                                                    <h3 class="case-result-h04">Planeamento e Crescimento Sustentável</h3>
                                                     <div class="case-result-paragraph">
-                                                        <p class="corporate-acquisition-bs">Acompanhamento periódico de indicadores, custos, margens e previsões de tesouraria para apoiar decisões de investimento ou contratação.</p>
+                                                        <p class="corporate-acquisition-bs">
+                                                            Acompanhamento periódico de indicadores, custos, margens e previsões de tesouraria para apoiar decisões de investimento ou contratação.
+                                                        </p>
                                                     </div>
                                                 </div>
 
                                                 <div class="case-result-list">
                                                     <div class="case-result-text-list">
-                                                        <div class="case-result-bxs">Gestão & Apoio</div>
-                                                        <div class="case-result-bs">Acompanhar a evolução mensal do negócio com orientação prática e linguagem simples.</div>
+                                                        <div class="case-result-bxs">Contexto</div>
+
+                                                        <div class="case-result-bs">
+                                                            Acompanhar a evolução mensal do negócio com orientação prática e linguagem simples.
+                                                        </div>
                                                     </div>
 
                                                     <div class="case-result-text-list key-outcome">
                                                         <div class="case-result-bxs">Resultados principais</div>
+
                                                         <div class="label-pointer-list">
                                                             <div data-wf--label-pointer--variant="primary" class="label-pointer">
                                                                 <div class="about-label-pointer w-variant-d6ab1b5e-ac11-7eab-ade6-7bec3224cd47"></div>
@@ -972,12 +1213,18 @@
 
                                             <div class="case-result-bottom">
                                                 <div class="case-result-tag">
-                                                    <div class="case-result-bxs">Gestão & Apoio</div>
+                                                    <div class="case-result-bxs">Gestão &amp; Apoio</div>
                                                 </div>
 
                                                 <div class="case-result-img">
                                                     <div class="btn-wrapper case-result-cms">
-                                                        <a data-wf--btn-primary--variant="white" data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab" data-wf-variant-state="d8b0d06c-e590-31ec-2115-697549a74e0c" href="mailto:carla.a.ribeiro@gmail.com" class="btn-primary-wrapper w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c w-inline-block">
+                                                        <a
+                                                            data-wf--btn-primary--variant="white"
+                                                            data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab"
+                                                            data-wf-variant-state="d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                            href="#wf-form-Footer-Form"
+                                                            class="btn-primary-wrapper w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c w-inline-block"
+                                                        >
                                                             <div class="btn-primary w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c left">
                                                                 <div class="btn-primary-test-wrapper">
                                                                     <div class="btn-primary-text w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c _1">Agendar Reunião</div>
@@ -988,17 +1235,43 @@
                                                             <div class="btn-primary w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c icon">
                                                                 <div class="arrow-btn-wrapper">
                                                                     <div class="arrow-wrapper">
-                                                                        <img width="24" height="24" alt="" src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg" loading="lazy" class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"/>
+                                                                        <img
+                                                                            width="24"
+                                                                            height="24"
+                                                                            alt=""
+                                                                            src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg"
+                                                                            loading="lazy"
+                                                                            class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                                        />
                                                                     </div>
 
                                                                     <div class="arrow-wrapper">
-                                                                        <img width="24" height="24" alt="" src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg" loading="lazy" class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"/>
+                                                                        <img
+                                                                            width="24"
+                                                                            height="24"
+                                                                            alt=""
+                                                                            src="https://cdn.prod.website-files.com/6a8f94db7c6c04a6b168fb7f/6a8fab188455fe1571acced5_Icon.svg"
+                                                                            loading="lazy"
+                                                                            class="arrow-btn w-variant-d8b0d06c-e590-31ec-2115-697549a74e0c"
+                                                                        />
                                                                     </div>
                                                                 </div>
                                                             </div>
                                                         </a>
                                                     </div>
-                                                    <img width="760" height="380" alt="" src="htimg/5.png" loading="lazy" sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 760px" srcset="img/5.png 500w,img/5.png 760w" class="cr-img"/>
+                                                    <img
+                                                        width="760"
+                                                        height="380"
+                                                        alt=""
+                                                        src="https://cdn.prod.website-files.com/6a90eac2adb2cf9322184655/6a90ec12de5562391f6c4df0_Image%20(7).webp"
+                                                        loading="lazy"
+                                                        sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 760px"
+                                                        srcset="
+                                                            https://cdn.prod.website-files.com/6a90eac2adb2cf9322184655/6a90ec12de5562391f6c4df0_Image%20(7)-p-500.webp 500w,
+                                                            https://cdn.prod.website-files.com/6a90eac2adb2cf9322184655/6a90ec12de5562391f6c4df0_Image%20(7).webp       760w
+                                                        "
+                                                        class="cr-img"
+                                                    />
                                                 </div>
                                             </div>
                                         </div>
@@ -1113,9 +1386,7 @@
                         <div class="stats-left">
                             <div class="stats-paragraph">
                                 <div data-wf--label-pointer--variant="primary" class="label-pointer">
-                                    <div
-                                        class="about-label-pointer w-variant-d6ab1b5e-ac11-7eab-ade6-7bec3224cd47"
-                                    ></div>
+                                    <div class="about-label-pointer w-variant-d6ab1b5e-ac11-7eab-ade6-7bec3224cd47"></div>
 
                                     <div class="about-bxs w-variant-d6ab1b5e-ac11-7eab-ade6-7bec3224cd47">
                                         O Nosso Impacto<br />
@@ -1148,31 +1419,20 @@
                                             <div class="stats-number-progress">
                                                 <div class="stats-number-left">
                                                     <div class="stats-h04 _1">3</div>
-
                                                     <div class="stats-h04 _1">4</div>
-
                                                     <div class="stats-h04 _1">5</div>
-
                                                     <div class="stats-h04 _1">6</div>
-
                                                     <div class="stats-h04 _1">7</div>
-
                                                     <div class="stats-h04 _1">8</div>
-
                                                     <div class="stats-h04 _1">9</div>
                                                 </div>
 
                                                 <div class="stats-number-right">
                                                     <div class="stats-h04 _1">3</div>
-
                                                     <div class="stats-h04 _1">4</div>
-
                                                     <div class="stats-h04 _1">5</div>
-
                                                     <div class="stats-h04 _1">6</div>
-
                                                     <div class="stats-h04 _1">7</div>
-
                                                     <div class="stats-h04 _1">8</div>
                                                 </div>
                                             </div>
@@ -1205,31 +1465,20 @@
                                             <div class="stats-number-progress">
                                                 <div class="stats-number-left">
                                                     <div class="stats-h04 _1">3</div>
-
                                                     <div class="stats-h04 _1">4</div>
-
                                                     <div class="stats-h04 _1">5</div>
-
                                                     <div class="stats-h04 _1">6</div>
-
                                                     <div class="stats-h04 _1">7</div>
-
                                                     <div class="stats-h04 _1">8</div>
-
                                                     <div class="stats-h04 _1">9</div>
                                                 </div>
 
                                                 <div class="stats-number-right">
                                                     <div class="stats-h04 _1">3</div>
-
                                                     <div class="stats-h04 _1">4</div>
-
                                                     <div class="stats-h04 _1">5</div>
-
                                                     <div class="stats-h04 _1">6</div>
-
                                                     <div class="stats-h04 _1">7</div>
-
                                                     <div class="stats-h04 _1">9</div>
                                                 </div>
                                             </div>
@@ -1262,31 +1511,20 @@
                                             <div class="stats-number-progress">
                                                 <div class="stats-number-left">
                                                     <div class="stats-h04 _1">2</div>
-
                                                     <div class="stats-h04 _1">3</div>
-
                                                     <div class="stats-h04 _1">4</div>
-
                                                     <div class="stats-h04 _1">5</div>
-
                                                     <div class="stats-h04 _1">6</div>
-
                                                     <div class="stats-h04 _1">7</div>
-
                                                     <div class="stats-h04 _1">8</div>
                                                 </div>
 
                                                 <div class="stats-number-right">
                                                     <div class="stats-h04 _1">3</div>
-
                                                     <div class="stats-h04 _1">4</div>
-
                                                     <div class="stats-h04 _1">5</div>
-
                                                     <div class="stats-h04 _1">6</div>
-
                                                     <div class="stats-h04 _1">7</div>
-
                                                     <div class="stats-h04 _1">8</div>
                                                 </div>
                                             </div>
@@ -1304,7 +1542,7 @@
                                 loading="lazy"
                                 width="668"
                                 height="820"
-                                alt="Abstract close-up image of light patterns and shadows on a smooth, pale surface, creating a fluid and soft texture effect."
+                                alt="Pormenor de luz e sombras suaves sobre superfície clara."
                                 srcset="
                                     img/Handshake Close-Up 1.png 500w,
                                     img/Handshake Close-Up 1.png       668w
@@ -1364,7 +1602,7 @@
                                                 <img
                                                     width="40"
                                                     height="48"
-                                                    alt="Portrait of a young man with dark hair wearing a beige jacket and gray shirt, looking slightly to the side against a muted gray background."
+                                                    alt="Retrato de Cristóvão Silva"
                                                     src="img/Profile.png"
                                                     loading="lazy"
                                                     class="profile-img-file"
@@ -1402,7 +1640,7 @@
                                     <img
                                         width="280"
                                         height="340"
-                                        alt="A man with light skin and dark hair wearing a brown blazer and gray shirt sits on a wooden chair in a modern indoor setting, gesturing with one hand while speaking."
+                                        alt="Cristóvão Silva sentado numa cadeira de madeira em ambiente interior moderno."
                                         src="img/cliente.png"
                                         loading="lazy"
                                         class="slider-image"
@@ -1440,7 +1678,7 @@
                                                 <img
                                                     width="40"
                                                     height="48"
-                                                    alt="A person with short blond hair wearing a light beige suit jacket, sitting on a wooden chair with a relaxed posture in a softly lit room with neutral walls and a window."
+                                                    alt="Retrato de Beatriz Costa"
                                                     src="img/Beatriz.png"
                                                     loading="lazy"
                                                     class="profile-img-file"
@@ -1478,7 +1716,7 @@
                                     <img
                                         width="280"
                                         height="340"
-                                        alt="A person with short blond hair wearing a light beige suit jacket, sitting on a wooden chair with a relaxed posture in a softly lit room with neutral walls and a window."
+                                        alt="Beatriz Costa sentada em sala iluminada por luz natural."
                                         src="img/Beatriz.png"
                                         loading="lazy"
                                         class="slider-image"
@@ -1516,7 +1754,7 @@
                                                 <img
                                                     width="40"
                                                     height="48"
-                                                    alt="An older man with white hair wearing a black suit, white shirt, and dark tie, sitting on a wooden chair with a window showing a blurred outdoor view behind him."
+                                                    alt="Retrato de André Ferreira"
                                                     src="img/Andre.png"
                                                     loading="lazy"
                                                     class="profile-img-file"
@@ -1554,7 +1792,7 @@
                                     <img
                                         width="280"
                                         height="340"
-                                        alt="An older man with white hair wearing a black suit, white shirt, and dark tie, sitting on a wooden chair with a window showing a blurred outdoor view behind him."
+                                        alt="André Ferreira sentado junto a janela."
                                         src="img/Andre.png"
                                         loading="lazy"
                                         class="slider-image"
@@ -1592,7 +1830,7 @@
                                                 <img
                                                     width="40"
                                                     height="48"
-                                                    alt="A man with light skin and wavy brown hair is sitting on a wooden chair near large windows, wearing a brown blazer over a light gray shirt and gray pants, with one leg crossed and hands resting on his lap."
+                                                    alt="Retrato de Sofia Pires"
                                                     src="img/Sofia.png"
                                                     loading="lazy"
                                                     class="profile-img-file"
@@ -1630,7 +1868,7 @@
                                     <img
                                         width="280"
                                         height="340"
-                                        alt="A man with light skin and wavy brown hair is sitting on a wooden chair near large windows, wearing a brown blazer over a light gray shirt and gray pants, with one leg crossed and hands resting on his lap."
+                                        alt="Sofia Pires sentada em sala iluminada."
                                         src="img/Sofia.png"
                                         loading="lazy"
                                         class="slider-image"
@@ -1704,7 +1942,7 @@
                                                 <div class="faq-label">
                                                     <div class="faq-bxs">Resposta</div>
                                                 </div>
-                                                <p class="faq-bm">Trabalhamos com empresas, freelancers, empresários em nome individual e particulares, adaptando os nossos serviços à realidade de cada cliente.<br data-wf-component-id="2af04ed2-e39f-4080-9ee0-aebdf9d764ad" data-wf-variant-state="base"/></p>
+                                                <p class="faq-bm">Trabalhamos com empresas, freelancers, empresários em nome individual e particulares, adaptando os nossos serviços à realidade de cada cliente.<br data-wf-component-id="2af04ed2-e39f-4080-9ee0-aebdf9d764ad" data-wf-variant-state="base" /></p>
                                             </div>
 
                                             <div class="faq-btn mobile-hide">
@@ -1832,8 +2070,7 @@
                                                 <div class="faq-label">
                                                     <div class="faq-bxs">Resposta</div>
                                                 </div>
-                                                <p class="faq-bm">Sim, apoio a criação de empresas e esse é um dos meus maiores objetivos:<br>
-                                                Impulsionar empreendedores desde o início, garantindo que começam com estrutura, segurança e apoio contínuo para crescer.</p>
+                                                <p class="faq-bm">Sim, apoio a criação de empresas e esse é um dos meus maiores objetivos:<br />Impulsionar empreendedores desde o início, garantindo que começam com estrutura, segurança e apoio contínuo para crescer.</p>
                                             </div>
 
                                             <div class="faq-btn mobile-hide">
@@ -2098,7 +2335,7 @@
                 <img
                     width="1440"
                     height="900"
-                    alt="A man with short red hair and a mustache wearing a brown jacket sits at a table with an open notebook and a laptop, engaged in conversation with two blurred individuals in a meeting room."
+                    alt="Reunião de trabalho numa mesa com portátil e caderno."
                     src="img/footer.png"
                     loading="lazy"
                     srcset="
@@ -2119,7 +2356,7 @@
                             width="571"
                             height="114"
                             alt="BusinessFlow"
-                            src="img/Logo_white.png"
+                            src="img/logo_white.png"
                             loading="lazy"
                             class="footer-brand-img"
                         />
@@ -2174,7 +2411,7 @@
                                                 data-wf--btn-primary--variant="base"
                                                 data-wf-component-id="244296c1-8bf9-4532-9cbd-3f6d94d7d2ab"
                                                 data-wf-variant-state="base"
-                                                href="mailto:Carla.a.ribeiro@gmail.com?subject=Pedido%20de%20contacto%20%E2%80%94%20BusinessFlow"
+                                                href="mailto:carla.a.ribeiro@gmail.com?subject=Pedido%20de%20contacto%20%E2%80%94%20BusinessFlow"
                                                 class="btn-primary-wrapper w-inline-block"
                                             >
                                                 <div class="btn-primary left">
@@ -2229,7 +2466,7 @@
                                 <div class="footer-nav-item-link-label">
                                     <div class="footer-bs">Legal</div>
                                     <div class="footer-nav-item-link">
-                                        <a href="politica-privacidade.html" class="nav-link">Política de Privacidade</a>
+                                        <a href="politica-de-privacidade.html" class="nav-link">Política de Privacidade</a>
                                         <a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener noreferrer" class="nav-link">Livro de Reclamações</a>
                                     </div>
                                 </div>
@@ -2285,7 +2522,7 @@
                             nome
                         ].join("\n");
 
-                        return `mailto:Carla.a.ribeiro@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+                        return `mailto:carla.a.ribeiro@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
                     }
 
                     function updateHref() {
@@ -2311,6 +2548,7 @@
                 })();
             </script>
         </section>
+
         <script
             src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6a8f94db7c6c04a6b168fb7f"
             type="text/javascript"
